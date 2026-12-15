@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:11:28.806Z",
+ "updatedAt": "2026-12-15T01:16:32.969Z",
  "topics": [
   "UX",
   "CRO",
@@ -8,6 +8,314 @@
   "IA"
  ],
  "items": [
+  {
+   "url": "https://www.abondance.com/20261214-3166053-mesurer-visibilite-ia.html",
+   "title": "Mesurer sa visibilité IA : méthode en 4 niveaux, outils et limites du prompt monitoring",
+   "source": "Abondance",
+   "date": "2026-12-14T17:40:43.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Ce qu'il faut retenir : Suivre une marque dans les IA revient à mesurer deux choses : sa part de voix (est-elle citée ?) et sa qualité perçue (que disent les IA d'elle ?). Aucune mesure n'est exacte : les conversations s",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/14/accuse-detre-a-la-traine-dans-la-course-a-lia-apple-defend-sa-strategie-et-les-progres-de-siri/",
+   "title": "Accusé d’être à la traîne dans la course à l’IA, Apple défend sa stratégie et les progrès de Siri",
+   "source": "Siècle Digital",
+   "date": "2026-12-14T14:59:25.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Pour retrouver des informations sur son téléphone, John Ternus, le PDG d’Apple, n’hésite pas à utiliser Siri pour obtenir de l’aide. Cet assistant a notamment pu lui expliquer la marche à suivre pour allumer une machine ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/14/avec-son-nouveau-modele-gpt-63-astra-openai-privilegie-lefficacite-plutot-que-la-course-a-la-puissance/",
+   "title": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l’efficacité plutôt que la course à la puissance",
+   "source": "Siècle Digital",
+   "date": "2026-12-14T14:26:25.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Les réponses du dernier modèle d’OpenAI n’étaient pas toujours celles attendues par les utilisateurs. Le groupe a choisi de lancer une nouvelle version, GPT-6.3 Astra, qui se distingue par sa précision et sa consommation",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/14/les-reseaux-sociaux-bientot-interdits-aux-moins-de-15-ans-en-france-bruxelles-vient-de-lever-un-obstacle-majeur/",
+   "title": "Les réseaux sociaux bientôt interdits aux moins de 15 ans en France ? Bruxelles vient de lever un obstacle majeur",
+   "source": "Siècle Digital",
+   "date": "2026-12-14T14:18:35.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Votre enfant n’aura peut-être plus accès à ses comptes puisque la Commission européenne a donné son aval à la France. Notre pays pourrait ainsi rejoindre plusieurs pays, dont l’Australie, qui a interdit l’accès aux résea",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/14/des-millions-de-passeports-exposes-sur-internet-meme-emmanuel-macron-et-le-prince-harry-nont-pas-ete-epargnes/",
+   "title": "Des millions de passeports exposés sur Internet, même Emmanuel Macron et le prince Harry n’ont pas été épargnés",
+   "source": "Siècle Digital",
+   "date": "2026-12-14T14:10:16.000Z",
+   "score": 6,
+   "topics": [
+    "UX"
+   ],
+   "summary": "Les personnalités ne sont pas épargnées par les failles de sécurité informatique. Après une série d’intrusions dans plusieurs systèmes d’immigration, des millions de documents personnels, dont ceux du prince Harry et d’E",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.abondance.com/20261214-3165813-lancement-webiq-microsoft-agent-achat-ia.html",
+   "title": "Microsoft lance Web IQ Commerce pour alimenter les agents d’achat IA",
+   "source": "Abondance",
+   "date": "2026-12-14T14:04:37.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Ce qu'il faut retenir : Microsoft a ouvert en préversion privée Web IQ Commerce, trois API (Search, Offers, Product Details) qui donnent aux agents IA un accès structuré à 40 milliards d'offres produits, pour 7 dollars l",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/elon-musk-va-eriger-un-mur-geant-pour-etouffer-le-vacarme-de-son-data-center-les-riverains-sont-a-bout/",
+   "title": "Elon Musk va ériger un mur géant pour étouffer le vacarme de son data center, les riverains sont à bout",
+   "source": "Presse-citron",
+   "date": "2026-12-14T14:00:13.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Pour faire tourner son intelligence artificielle à plein régime, Elon Musk a bâti un complexe industriel qui empêche tout un quartier de dormir. Il va désormais tenter de mitiger ce bruit assourdissant.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/14/la-course-a-lia-provoque-une-envolee-historique-du-prix-des-ordinateurs/",
+   "title": "La course à l’IA provoque une envolée historique du prix des ordinateurs",
+   "source": "Siècle Digital",
+   "date": "2026-12-14T13:54:30.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "La course à l’intelligence artificielle entraîne une hausse record des prix des ordinateurs dans plusieurs grandes économies, avec des augmentations dépassant parfois 10 % en un an. Une forte augmentation du prix des ord",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/14/les-ia-commencent-a-communiquer-dans-un-langage-que-les-humains-ne-comprennent-pas-et-les-experts-sinquietent/",
+   "title": "Les IA commencent à communiquer dans un langage que les humains ne comprennent pas et les experts s’inquiètent",
+   "source": "Siècle Digital",
+   "date": "2026-12-14T13:35:52.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Selon le président de Microsoft, les agents IA commenceraient à utiliser, pour communiquer entre eux, un langage que les humains ne comprennent pas. Baptisé « neuralese », ce dernier soulève de nombreuses interrogations.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/achat-en-adieu-sms-validation-technique-sans-effort-france/",
+   "title": "Achat en ligne : adieu le SMS de validation, voici la technique sans aucun effort qui va le remplacer en France",
+   "source": "Presse-citron",
+   "date": "2026-12-14T12:48:23.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Une alternative au SMS de validation, avec code à six chiffres, arrive progressivement en France. L'utilisateur n'a plus rien à recopier, puisque la vérification se fait automatiquement sur le réseau de l'opérateur.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.journaldunet.com/solutions/dsi/1560161-former-des-ingenieurs-seniors-a-l-ere-de-l-ia/",
+   "title": "Former des ingénieurs seniors à l'ère de l'IA",
+   "source": "JDN E-business",
+   "date": "2026-12-14T11:30:03.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Si l'IA écrit le code et que les entreprises ne recrutent plus de juniors, qui seront les seniors de demain ? Il faut repenser la revue de code et la formation.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/chatgpt-mise-a-jour-gpt-6-3-astra-avantage/",
+   "title": "ChatGPT devient soudainement très intéressant après cette mise à jour : GPT-6.3 Astra est là et propose un énorme avantage",
+   "source": "Presse-citron",
+   "date": "2026-12-14T10:54:37.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "OpenAI lance le modèle GPT-6.3 Astra pour gérer les tâches les plus complexes sur ChatGPT. Celui-ci est presque aussi puissant que Claude Fable 5.2, mais est plus efficace. Et OpenAI propose ce modèle sur l'abonnement Ch",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/gpt-6-3-astra-cas-usage-marketing-a-tester-110177/",
+   "title": "GPT-6.3 Astra passe un cap : 15 usages marketing à tester",
+   "source": "Leptidigital",
+   "date": "2026-12-14T10:44:20.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "OpenAI vient de lancer GPT-6.3 Astra, son nouveau modèle le plus puissant. Quels nouveaux types de tâches pouvez-vous vraiment tester de lui confier ? On fait le point sur 15 cas d’usages à envisager et tester en priorit",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/gpt-6-3-astra-nouveau-modele-phare-openai/",
+   "title": "GPT-6.3 Astra : ce qui change avec le nouveau modèle phare d’OpenAI",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-14T10:24:23.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "OpenAI déploie GPT-6.3 Astra dans ChatGPT et Codex. Le modèle perçoit désormais directement le son et le mouvement, et peut travailler seul pendant des heures sur une même demande.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/top-20-modeles-ia-performants-decembre-2026/",
+   "title": "Top 20 des modèles d’IA les plus performants en décembre 2026",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-14T10:15:20.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Google garde le podium du classement Arena avec Gemini 4 Carbon. Anthropic place neuf modèles dans le top 20 et prend la tête de l'IA agentique avec Claude Fable 5.2.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/detecteur-images-videos-ia-google-openai-synthid-detector-110173/",
+   "title": "Ce détecteur d’images et vidéos générées par les IA de Google et OpenAI est gratuit (et fiable)",
+   "source": "Leptidigital",
+   "date": "2026-12-14T09:42:54.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Cette image ou vidéo qui circule sur le web a-t-elle été générée par une IA de Google ou OpenAI ? Depuis le 10 décembre 2026, SynthID Detector, l’outil gratuit en ligne de Google, est devenu plus fiable, grâce à un doubl",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/ia-soigner-maladies-anthropic-claude-industrie-pharmaceutique/",
+   "title": "“L’IA peut soigner des maladies” : le patron d’Anthropic promet d’importantes découvertes à venir et révèle comment Claude est déjà utilisé par l’industrie pharmaceutique",
+   "source": "Presse-citron",
+   "date": "2026-12-14T09:00:14.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Le patron d'Anthropic évoque d'importantes découvertes à venir grâce à l'analyse du génome par l'intelligence artificielle et révèle aussi comment Claude est déjà utilisé dans l'industrie pharmaceutique.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/cyberattaques-par-ia-bill-gates-predit-une-crise-majeure-chaque-semaine-des-2027/",
+   "title": "Cyberattaques par IA : Bill Gates prédit une crise majeure « chaque semaine » dès 2027",
+   "source": "Presse-citron",
+   "date": "2026-12-14T08:30:16.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Habituellement optimiste face aux nouvelles technologies, Bill Gates change radicalement de ton face à l’intelligence artificielle. À tel point qu’il prédit une vague sans précédent de cyberattaques dès l’an prochain.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/microsoft-ads-dans-quels-cas-bing-complete-google-ads",
+   "title": "Microsoft Ads : dans quels cas le réseau Bing complète vraiment Google Ads",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-14T08:30:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Dans la plupart des plans média que je relis, Microsoft Ads apparaît soit pas du tout, soit en dernière ligne, avec un budget symbolique et la mention « à tester ». C’est dommage, parce que ce réseau publicitaire, qui di",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/reseau-transmission-ia-comment-generations-efap-prepare-etudiants-marche-emploi/",
+   "title": "Réseau, transmission, IA : comment « Générations EFAP » prépare ses étudiants au marché de l’emploi",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-14T08:17:39.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Sylvie Chenivesse et Sarah Laurent, respectivement directrices de l'EFAP Lyon et de l'EFAP Paris, nous présentent cette nouvelle approche, qui aide les élèves pendant leur cursus et facilite leur insertion professionnell",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.ux-republic.com/tendances-ux-2027-agents-ia-designers/",
+   "title": "UX en 2027 : ce que 100 designers voient venir",
+   "source": "UX Republic",
+   "date": "2026-12-14T08:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "UX",
+    "IA"
+   ],
+   "summary": "Les agents IA arrivent en tête, le design dans le code s’installe, et la moitié des designers se disent pessimistes pour leur métier. Nous avons lu la dernière enquête Lyssna sur les tendances UX 2027 avec notre regard d",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/tetris-space-invaders-breakout-arreter-cyberattaques-ia/",
+   "title": "Tetris, Space Invaders ou Breakout peuvent arrêter des cyberattaques : ils utilisent des jeux vidéo pour distraire l’IA, un modèle a complètement oublié son objectif",
+   "source": "Presse-citron",
+   "date": "2026-12-14T07:00:33.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Des chercheurs ont découvert une technique pour détecter et ralentir les cyberattaques pilotées par l'IA en proposant des jeux vidéo à celle-ci.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/selection-formation-social-media-manager-330/",
+   "title": "5 formations pour devenir social media manager",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-14T07:00:21.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Une sélection de formations pour apprendre les techniques du social media management et maîtriser les réseaux sociaux à l'ère de l'IA.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogduwebdesign.com/blog/webdesign/tendances-webdesign.html",
+   "title": "Tendances webdesign 2027 : les 11 tendances qui comptent, selon les études",
+   "source": "Blog du Webdesign",
+   "date": "2026-12-14T07:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "CRO",
+    "IA"
+   ],
+   "summary": "60 % des 18-24 ans trouvent « paresseuses, négligentes et bon marché » les marques qui utilisent l’IA pour leurs contenus. Ce chiffre d’Accenture, publié le 18 novembre 2026, résume l’année qui vient mieux que n’importe ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogduwebdesign.com/blog/graphisme/inspiration-graphique/tendances-couleur-design.html",
+   "title": "Couleur tendance 2027 : les 10 teintes qui vont compter en design graphique",
+   "source": "Blog du Webdesign",
+   "date": "2026-12-13T07:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "UX"
+   ],
+   "summary": "Benjamin Moore, Sherwin-Williams, Dulux, Behr : quatre couleurs de l’année 2027, quatre verts. Chaque fin d’année, un client vous demande « les couleurs de 2027 » pour sa nouvelle campagne. Entre Pantone, les cabinets de",
+   "takeaway": ""
+  },
   {
    "url": "https://siecledigital.fr/2026/12/11/google-ameliore-son-outil-gratuit-pour-distinguer-les-vraies-photos-des-images-generees-par-ia/",
    "title": "Google améliore son outil gratuit pour distinguer les vraies photos des images générées par IA",
@@ -3389,318 +3697,6 @@
     "IA"
    ],
    "summary": "COMPUTE POWER · Richard Menneveux · 01/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Le développeur de Claude a repoussé d’au moins six semaines le préentraînement de son prochain modèle pour en renforce",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/ia-information-lignes-rouges-france-televisions-parisien-loopsider/",
-   "title": "IA et information : les lignes rouges de France Télévisions, du Parisien et de Loopsider",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-01T06:00:04.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "L'IA a fait une entrée fracassante dans l'écosystème média. France Télévisions, Le Parisien et Loopsider ont détaillé ce qu'ils confient à l'IA et ce qu'ils s'interdisent. Tous refusent de faire passer un contenu synthét",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/doctolib-va-lancer-une-ia-qui-vous-donne-des-conseils-de-sante-et-repond-a-vos-questions-medicales/",
-   "title": "Doctolib va lancer une IA qui vous donne des conseils de santé et répond à vos questions médicales",
-   "source": "Presse-citron",
-   "date": "2026-12-01T05:53:42.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Des évolutions majeures vont être lancées sur le service.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/anthropic-rassure-decouverte-cryptographie/",
-   "title": "Votre compte bancaire et vos données sont toujours à l’abri : Anthropic rassure tout le monde en annonçant sa nouvelle découverte en cryptographie",
-   "source": "Presse-citron",
-   "date": "2026-12-01T05:30:16.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "De folles rumeurs sur une IA qui serait capable de casser des algorithmes de chiffrement ont circulé sur la toile depuis quelques jours. Anthropic annonce finalement ce qu'il a découvert et rassure tout le monde.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/une-greve-dans-les-aeroports-de-paris-juste-avant-noel-le-preavis-est-depose-ce-quil-faut-savoir/",
-   "title": "Une grève dans les aéroports de Paris juste avant Noël ? Le préavis est déposé, ce qu’il faut savoir",
-   "source": "Presse-citron",
-   "date": "2026-11-30T18:00:12.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Alors que les premiers départs en vacances d’hiver approchent à grands pas, un nouveau bras de fer social s’engage chez les Aéroports de Paris. Faut-il déjà craindre des perturbations dans les terminaux de la capitale po",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/word-excel-powerpoint-amazon-alternatives-logiciels-microsoft/",
-   "title": "Word, Excel et PowerPoint en danger : Amazon vient d’annoncer ses propres alternatives aux logiciels de Microsoft",
-   "source": "Presse-citron",
-   "date": "2026-11-30T17:00:28.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "À son tour, Amazon va lancer des concurrents directs de Microsoft Word, Excel et PowerPoint. Ils seront intégrés à Quick, l'assistant IA qu'Amazon propose aux entreprises via AWS.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/comment-utiliser-chatgpt-developper-entreprise-7-missions-entrepreneurs",
-   "title": "Comment utiliser ChatGPT pour développer son entreprise : 7 missions qui pourraient tout changer pour les entrepreneurs",
-   "source": "Webmarketing & co'm",
-   "date": "2026-11-30T15:00:00.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Vous utilisez déjà ChatGPT pour rédiger un mail ou brainstormer une campagne, mais la recherche, les relances et les vérifications finissent toujours sur votre bureau. OpenAI y répond avec les « dots », des agents qui co",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/fin-de-ladsl-des-millions-de-francais-vont-perdre-leur-connexion-internet-en-janvier-2027-sils-habitent-une-de-ces-2097-communes/",
-   "title": "Fin de l’ADSL : des millions de Français vont perdre leur connexion internet en janvier 2027 s’ils habitent une de ces 2097 communes",
-   "source": "Presse-citron",
-   "date": "2026-11-30T14:37:02.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "L’arrêt est prévu pour dans quelques semaines !",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/oublies-renaissance-centaines-morceaux-musique-ressuscites-grace-lia-equipe-scientifiques/",
-   "title": "Oubliés depuis la Renaissance, des centaines de morceaux de musique ont été ressuscités grâce à l’IA par cette équipe de scientifiques",
-   "source": "Presse-citron",
-   "date": "2026-11-30T14:03:58.000Z",
-   "score": 6,
-   "topics": [
-    "UX",
-    "IA"
-   ],
-   "summary": "Pour éviter que des partitions du XVe et du XVIe siècle tombent dans l'oubli, une équipe pluridisciplinaire de chercheurs les a traduites en notation moderne avec l'aide de l'intelligence artificielle. Accessibles gratui",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/dites-adieu-aux-prises-classiques-voici-la-nouvelle-prise-electrique-sans-travaux-qui-les-remplace-des-aujourdhui/",
-   "title": "Dites adieu aux prises classiques : voici la nouvelle prise électrique sans travaux qui les remplace dès aujourd’hui",
-   "source": "Presse-citron",
-   "date": "2026-11-30T13:54:36.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Une évolution sensible des prises électriques s’est produite et elle change beaucoup de choses dans nos logements.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/vous-utilisez-ia-gagner-temps-erreurs-entrepreneurs",
-   "title": "Vous utilisez l’IA pour gagner du temps ? Ces erreurs d’entrepreneurs vous font faire tout l’inverse",
-   "source": "Webmarketing & co'm",
-   "date": "2026-11-30T13:00:00.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Vous avez misé sur l’IA pour souffler un peu, et votre journée n’a jamais été aussi chargée ? Vous êtes loin d’être seul(e) : d’après le baromètre France Num 2026, 40 % des TPE-PME utilisent désormais au moins une soluti",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/11/30/openai-accuse-apple-de-tout-faire-pour-empecher-le-lancement-de-ses-futurs-appareils-ia/",
-   "title": "OpenAI accuse Apple de tout faire pour empêcher le lancement de ses futurs appareils IA",
-   "source": "Siècle Digital",
-   "date": "2026-11-30T11:15:39.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Les affaires de vol de secrets industriels ne sont pas rares dans le monde de la technologie. Ces informations représentent le nerf de la guerre pour les entreprises qui développent de nouveaux produits. Le secteur de l’",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/11/30/amazon-entre-dans-la-bataille-des-suites-bureautiques-et-defie-microsoft-et-google/",
-   "title": "Amazon entre dans la bataille des suites bureautiques et défie Microsoft et Google",
-   "source": "Siècle Digital",
-   "date": "2026-11-30T11:10:42.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Alors que Google Docs rythme le quotidien de nombreuses entreprises, Amazon a décidé de défier Google et Microsoft en lançant ses propres solutions. Vous connaissez des plateformes comme cette marketplace, qui peuvent vo",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/11/30/temu-contraint-de-revoir-ses-pratiques-pour-mieux-proteger-les-consommateurs-europeens/",
-   "title": "Temu contraint de revoir ses pratiques pour mieux protéger les consommateurs européens",
-   "source": "Siècle Digital",
-   "date": "2026-11-30T11:07:48.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "À la suite d’une enquête menée par les autorités européennes, le géant du e-commerce Temu est contraint de revoir ses pratiques commerciales afin de mieux protéger les consommateurs. Temu obligé de revoir ses pratiques a",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/11/30/apres-avoir-paralyse-des-entreprises-dans-le-monde-entier-microsoft-veut-limiter-ses-futures-pannes-a-une-heure/",
-   "title": "Après avoir paralysé des entreprises dans le monde entier, Microsoft veut limiter ses futures pannes à une heure",
-   "source": "Siècle Digital",
-   "date": "2026-11-30T11:03:17.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Les 12 et 13 novembre 2026, Microsoft a connu l’une des pannes les plus importantes de son histoire. Si le groupe de Redmond a mis plus de 24 heures à rétablir ses services, il espère à l’avenir pouvoir le faire en une h",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.leptidigital.fr/webmarketing/seo/apercus-ia-google-perte-taux-clic-france-etude-ahrefs-107666/",
-   "title": "Étude : le vrai impact du déploiement des aperçus IA de Google en France (c’est pire que prévu)",
-   "source": "Leptidigital",
-   "date": "2026-11-30T10:45:00.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Vos clics SEO baissent depuis l’été alors que vos positions SEO restent stables ? Trois mois après l’arrivée des Aperçus IA de Google en France, Ahrefs a mesuré leur effet sur le taux de clic de 31 612 mots-clés français",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/search-console-google-apprete-afficher-clics-ai-overviews-ai-mode/",
-   "title": "Search Console : Google s’apprête à afficher les clics issus des AI Overviews et de l’AI Mode",
-   "source": "Blog du Modérateur",
-   "date": "2026-11-30T10:31:55.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Selon le média Search Engine Roundtable, qui s'appuie sur une source anonyme, Google s'apprête à ajouter les clics au rapport IA de la Search Console. On fait le point.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/decode-mediadays-imagine-summit-les-27-rendez-vous-tech-de-decembre-2026/900000077?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "title": "Décode, MediaDays, Imagine Summit : les 27 rendez-vous tech de décembre 2026",
-   "source": "FrenchWeb",
-   "date": "2026-11-30T10:24:07.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "Parcours utilisateur",
-    "IA"
-   ],
-   "summary": "IN THE LOOP · La rédaction · 30/11/2026 Accès réservé — consultez les conditions sur FrenchWeb Le 15 décembre, deux rendez-vous à destination des équipes marketing et des éditeurs pour 2027. Avec DÉCODE, le groupe POSITI",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.abondance.com/20261130-3113706-smx-paris-2027-call-for-speakers.html",
-   "title": "SMX Paris 2027 : proposez votre sujet avant le 1er février",
-   "source": "Abondance",
-   "date": "2026-11-30T10:01:52.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "En deux ans, l'arrivée des IA a bousculé le SEO comme le SEA. Nos outils, nos façons de mesurer et même l'organisation de nos équipes ont changé, et personne n'a encore de recette établie. Tout le monde se retrouve un pe",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/google-avoue-ia-cest-du-seo-strategie-seo-ere-ia-doit-corriger",
-   "title": "Google l’avoue enfin : l’IA, c’est du SEO ! Ce que votre stratégie SEO à l’ère de l’IA doit corriger",
-   "source": "Webmarketing & co'm",
-   "date": "2026-11-30T10:00:00.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Et si la plus grosse annonce SEO de l'automne était passée sous votre radar ? Lors d'une grande conférence à Barcelone, début octobre, un représentant de Google a livré un message limpide : utilisez l'IA, mais utilisez-l",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.leptidigital.fr/webmarketing/seo/ai-overviews-google-documente-choix-liens-sources-107656/",
-   "title": "AI Overviews : Google dévoile enfin comment il choisit ses sources (ce qu’il faut avoir)",
-   "source": "Leptidigital",
-   "date": "2026-11-30T09:38:34.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Pourquoi Google cite tel site plutôt qu’un autre dans ses réponses générées par IA ? Le 24 novembre 2026, il a publié une documentation qui décrit enfin comment AI Overviews et AI Mode choisissent et affichent leurs sour",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/ia-10-generateurs-images-performants-novembre/",
-   "title": "IA : les 10 générateurs d’images les plus performants en novembre 2026",
-   "source": "Blog du Modérateur",
-   "date": "2026-11-30T09:37:03.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Arrivé début novembre, GPT Image 2.6 se hisse sur les trois podiums d’Arena sans déloger son aîné. Avec MAI-Image-2.7, Microsoft s’impose comme le premier rival d’OpenAI.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/chatgpt-4-ans-code-rouge-google-milliard-utilisateurs/",
-   "title": "ChatGPT a 4 ans : du « code rouge » de Google au milliard d’utilisateurs, voici les 5 dates qui ont bouleversé notre quotidien",
-   "source": "Presse-citron",
-   "date": "2026-11-30T08:55:25.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "ChatGPT fête ses 4 ans aujourd'hui. Celui-ci était lancé sous forme de préversion le 30 novembre 2022, mais sa popularité a rapidement grimpé. Et le buzz de ChatGPT aurait même fait paniquer Google dès décembre 2022.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/signitic-offre-35-bannieres-signature-email-voeux-2027/",
-   "title": "Signitic offre 35 bannières de signature email pour vos vœux 2027",
-   "source": "Blog du Modérateur",
-   "date": "2026-11-30T08:44:32.000Z",
-   "score": 6,
-   "topics": [
-    "UX",
-    "Webmarketing"
-   ],
-   "summary": "Comme chaque année, l'éditeur français détenu par le groupe Positive met à disposition 35 bannières gratuites pour adresser ses vœux 2027 aux clients et partenaires.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/chatgpt-voler-premiere-etape-parcours-achat",
-   "title": "ChatGPT est-il en train de voler la première étape de votre parcours d’achat ?",
-   "source": "Webmarketing & co'm",
-   "date": "2026-11-30T08:30:00.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "Parcours utilisateur"
-   ],
-   "summary": "Depuis l'arrivée de ChatGPT Ads en France, je travaille sur ce nouveau canal publicitaire et sur les questions qu'il pose à nos habitudes d'acquisition. Mes premières campagnes m'ont confronté à un paradoxe : je peux mes",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogduwebdesign.com/blog/tech/canva-mcp.html",
-   "title": "Canva MCP : créer vos visuels Canva depuis Claude ou ChatGPT, ce qui change pour les designers",
-   "source": "Blog du Webdesign",
-   "date": "2026-11-30T08:00:00.000Z",
-   "score": 6,
-   "topics": [
-    "UX",
-    "IA"
-   ],
-   "summary": "Un post Instagram en 25 secondes, sans ouvrir Canva. Avec un « 5 » posé en travers du mot d’à côté.Le 23 novembre 2026, Canva a ouvert son serveur MCP à tous les agents et développeurs, sans liste d’attente. Pour vous, c",
    "takeaway": ""
   }
  ]
