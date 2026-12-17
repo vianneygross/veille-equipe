@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T16:58:51.526Z",
+ "updatedAt": "2026-12-17T12:46:10.746Z",
  "topics": [
   "UX",
   "CRO",
@@ -8,6 +8,231 @@
   "IA"
  ],
  "items": [
+  {
+   "url": "https://www.presse-citron.net/cest-historique-lyon-nest-plus-la-troisieme-ville-de-france-cette-ville-en-pleine-croissance-la-remplace/",
+   "title": "C’est historique : Lyon n’est plus la troisième ville de France, cette ville en pleine croissance la remplace",
+   "source": "Presse-citron",
+   "date": "2026-12-17T12:41:07.000Z",
+   "score": 6,
+   "topics": [
+    "CRO"
+   ],
+   "summary": "Un gros changement démographique en cours.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/tiktok-addictif-ue-amende-reseau-social/",
+   "title": "TikTok est jugé trop addictif : l’UE inflige une lourde amende de 1,91 milliard d’euros au réseau social",
+   "source": "Presse-citron",
+   "date": "2026-12-17T12:35:03.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Bruxelles vient d'infliger une amende de 1,91 milliard d'euros au réseau social TikTok, pour manquement aux obligations du Digital Services Act. En cause, il y a la conception addictive de l'application.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/webmarketing/seo/google-core-update-janvier-2027-preannonce-fraicheur-110568/",
+   "title": "Core update de janvier 2027 : ce que Google va regarder de plus près",
+   "source": "Leptidigital",
+   "date": "2026-12-17T11:46:37.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "La core update de décembre n’est pas terminée que Google annonce déjà la suivante. La core update de janvier 2027 promet de mieux juger les contenus, y compris leur fraîcheur, sur les questions longues. Voici ce qu’il fa",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-pousse-une-derniere-fois-sa-mesure-avant-son-depart/",
+   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron pousse une dernière fois sa mesure avant son départ",
+   "source": "Presse-citron",
+   "date": "2026-12-17T10:55:47.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Le gouvernement a revu sa copie sur l’interdiction des réseaux sociaux. Une date d’application est même envisagée.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/webmarketing/google-analytics-4-trafic-direct-etude-sparktoro-dark-traffic-110209/",
+   "title": "Étude sur le « Dark Traffic » dans GA4 : 1 visite « directe » sur 5 n’en serait pas une",
+   "source": "Leptidigital",
+   "date": "2026-12-17T10:52:34.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Et si une partie de votre « trafic direct » venait en réalité de TikTok, de Slack ou d’une IA ? Une étude SparkToro avance que Google Analytics 4 se tromperait de source sur une visite sur cinq. Voici ce qu’il faut savoi",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/google-gemini-titanium-ia-empecher-cyberattaques/",
+   "title": "Même Bercy s’est fait pirater : Google vient de lancer Gemini Titanium, une nouvelle IA pour empêcher les cyberattaques",
+   "source": "Presse-citron",
+   "date": "2026-12-17T10:31:14.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Google lance Gemini Titanium, une nouvelle IA ultra-puissante pour identifier et corriger les failles de sécurité avant qu'elles ne soient exploitées par des hackers.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/comment-reussir-e-commerce-international",
+   "title": "Traduire son site ne suffit plus : comment vraiment réussir son e-commerce à l’international",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-17T10:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Ouvrir sa boutique en ligne à un nouveau marché semble aujourd’hui à portée de clic. Un plugin de traduction, quelques heures de relecture, une nouvelle devise dans le back-office, et le site est « disponible » en allema",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.abondance.com/20261217-3172558-pre-annonce-google-core-update-janvier-2027.html",
+   "title": "Google pré-annonce la Core Update de janvier 2027, alors que celle de décembre est encore en déploiement",
+   "source": "Abondance",
+   "date": "2026-12-17T09:59:41.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Ce qu'il faut retenir : Google a pré-annoncé le 16 décembre 2026 une Core Update pour janvier 2027, qui s'appliquera à toutes les langues et tous les pays où Google Search est disponible. Selon Google, cette mise à jour ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.journaldunet.com/solutions/dsi/1557999-pourquoi-la-qualite-technique-d-un-site-internet-est-aussi-importante-que-son-design/",
+   "title": "Pourquoi la qualité technique d'un site internet est aussi importante que son design",
+   "source": "JDN E-business",
+   "date": "2026-12-17T09:51:09.000Z",
+   "score": 6,
+   "topics": [
+    "UX",
+    "Webmarketing"
+   ],
+   "summary": "Le design ne suffit pas : performance, référencement, sécurité et accessibilité sont les piliers d'une présence numérique efficace et durable.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/claude-code-reduire-couts-quotas-usage-actions-110554/",
+   "title": "Claude Code : 13 actions pour réduire ses coûts sans perdre en qualité",
+   "source": "Leptidigital",
+   "date": "2026-12-17T09:38:27.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Vous atteignez votre limite Claude avant la fin de la semaine ? Voici un top 13 des astuces concrètes, paramétrages à configurer et recommandations, officiellement conseillées par Anthropic pour réduire la consommation d",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/jai-demande-chatgpt-perplexity-recommander-freelance-visibilite-ia",
+   "title": "J’ai demandé à ChatGPT et Perplexity de me recommander un freelance : ce que j’ai appris sur la visibilité dans les IA",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-17T08:30:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Ces dernières semaines, plusieurs prospects m'ont dit la même chose : « Je vous ai trouvé en demandant à ChatGPT. » Et pourtant, je n'avais rien fait de spécial pour ça, en tout cas rien de conscient. ...",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/utilisateurs-android-ue-google-remplacer-gemini-chatgpt-claude/",
+   "title": "Les utilisateurs d’Android vont remercier l’UE : Google vous permettra de remplacer Gemini par ChatGPT ou Claude",
+   "source": "Presse-citron",
+   "date": "2026-12-17T07:00:34.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Google prépare une importante nouveauté pour les utilisateurs de Claude et de ChatGPT sur Android. Les concurrents de Gemini pourront accéder à de nouvelles fonctionnalités du système d'exploitation pour être encore plus",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogduwebdesign.com/blog/tech/muse-meta.html",
+   "title": "Muse de Meta : 14 usages concrets, du perso au pro, et ce qu’il faut verrouiller",
+   "source": "Blog du Webdesign",
+   "date": "2026-12-17T07:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "CRO",
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Un panier Carrefour Drive rempli en deux minutes au lieu de dix. Et, dans le panier, un kilo de sucre pour une recette qui en demande 120 grammes.C’est le résultat d’une semaine passée avec Muse par un journaliste de Clu",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/ia-priorite-nationale-france-garantir-puissance-de-calcul-mistral/",
+   "title": "L’IA devient une priorité nationale pour la France : l’Etat vient de garantir 114,5 millions d’euros pour la puissance de calcul de Mistral",
+   "source": "Presse-citron",
+   "date": "2026-12-17T06:30:11.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Mistral vient de lever 229 millions d'euros de dette bancaire pour muscler sa puissance de calcul. Et 50 % de cette dette est garanti par l'Etat via un mécanisme dédié aux projets stratégiques qui n'a jamais été utilisé ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/comment-la-redoute-travaille-visibilite-reponses-chatgpt-gemini-perplexity/",
+   "title": "GEO : comment La Redoute travaille sa visibilité dans les réponses de ChatGPT, Gemini et Perplexity",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-17T06:00:26.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "François Marmousez, Global head of marketing de La Redoute, détaille la stratégie GEO du site e-commerce.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.abondance.com/20261216-3171378-annonce-google-core-update-decembre-2026.html",
+   "title": "Google Core Update de décembre 2026 : une mise à jour sous le sapin !",
+   "source": "Abondance",
+   "date": "2026-12-16T21:09:08.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "L’article \"Google Core Update de décembre 2026 : une mise à jour sous le sapin !\" a été publié sur le site Abondance.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/seo-google-december-2026-core-update/",
+   "title": "SEO : Google déploie une mise à jour majeure de ses algorithmes (December 2026 Core Update)",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-16T17:28:54.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Google confirme avoir lancé la December 2026 Core Update le 2 décembre, deux semaines avant de l'annoncer. Le déploiement peut durer jusqu'à trois semaines.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/leurope-fete-10-ans-galileo-systeme-navigation-revolutionnaire-affranchie-dependance-gps-americain/",
+   "title": "L’Europe fête les 10 ans de Galileo : un système de navigation révolutionnaire qui l’a affranchie de la dépendance au GPS américain",
+   "source": "Presse-citron",
+   "date": "2026-12-16T17:02:11.000Z",
+   "score": 6,
+   "topics": [
+    "Parcours utilisateur"
+   ],
+   "summary": "Sans Galileo, vous ne pourriez pas utiliser votre smartphone à son plein potentiel, ni profiter de la localisation au mètre près sur le GPS de votre voiture. Le programme fête cette année ses dix bougies, une belle occas",
+   "takeaway": ""
+  },
   {
    "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/openai-skydive-chatgpt-pilote-mac-cas-usage-pros-110204/",
    "title": "OpenAI Skydive : ChatGPT veut prendre le contrôle intégral de votre Mac (+ 10 cas d’usages concrets)",
@@ -3469,226 +3694,6 @@
     "Webmarketing"
    ],
    "summary": "Ce qu'il faut retenir : Le rendez-vous : le Success Marketing revient le 25 mai 2027 au Warehouse, sur l'Île de Nantes, avec une ouverture des portes à 8h45. Le code promo : ABONDANCE20 donne droit à 20 % de réduction su",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/votre-pilote-ia-marche-mais-six-mois-plus-tard-qui-utilise-encore/",
-   "title": "Votre pilote IA a marché, mais six mois plus tard, qui l’utilise encore ?",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-03T08:44:52.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Les outils sont là, ce qui manque, c'est le pilotage, du temps de manager, et une question que tout le monde se pose et à laquelle personne ne répond : comment forme-t-on encore des juniors ?",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/marketing-education-comment-parler-aux-professeurs-des-ecoles",
-   "title": "Marketing éducation : comment parler aux professeurs des écoles",
-   "source": "Webmarketing & co'm",
-   "date": "2026-12-03T08:30:00.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Les professeurs des écoles forment un public immense et difficile à atteindre. Ils choisissent souvent leurs outils seuls, travaillent au rythme du calendrier scolaire et se méfient de tout ce qui ressemble à de la publi",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/breaking-news/efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectures-d-ia/a152d08f-f5c1-46c5-b664-c2c664d3de36?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "title": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-   "source": "FrenchWeb",
-   "date": "2026-12-03T07:48:00.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/meta-irl-facebook-instagram/",
-   "title": "Meta dévoile “IRL”, le petit frère ultra-pratique de Facebook et d’Instagram : voici à quoi ce nouveau réseau social va vous servir",
-   "source": "Presse-citron",
-   "date": "2026-12-03T06:00:58.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Meta va lancer une nouvelle application appelée IRL qui est dédiée aux événements de Facebook. L'utilisateur pourra trouver des événements pour une date, explorer des centres d'intérêt, ou utiliser une carte pour trouver",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
-   "source": "FrenchWeb",
-   "date": "2026-12-03T05:34:47.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "ZERO TRUST ZONE · Richard Menneveux · 03/12/2026 Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration. Les résultat",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/breaking-news/presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-sur-l-ia/40be4f77-0787-4e72-92be-5a2436d3f37f?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "title": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-   "source": "FrenchWeb",
-   "date": "2026-12-03T04:52:26.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/chatgpt-dots-disponible-france-openai/",
-   "title": "ChatGPT “Dots” est enfin disponible en France : c’est la plus grande nouveauté OpenAI de l’année",
-   "source": "Presse-citron",
-   "date": "2026-12-02T19:23:19.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Après l'avoir présenté en septembre, OpenAI vient d'annoncer la disponibilité de Dots sur l'abonnement ChatGPT Plus en France. Grâce à cette fonctionnalité, l'IA de ChatGPT devient très autonome et proactif, comme un vér",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/hackers-menaceraient-de-divulguer-100-go-de-donnees-criteo/",
-   "title": "Vous êtes peut-être concerné sans le savoir : des hackers menaceraient de divulguer 100 Go de données Criteo",
-   "source": "Presse-citron",
-   "date": "2026-12-02T18:24:14.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Selon Frenchbreaches, des hackers menaceraient de publier 100 Go de données volées chez l'entreprise de publicités en ligne Criteo. L'incident n'est pas encore confirmé. Mais ces données pourraient contenir des identifia",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/chatgpt-dots-agents-ia-autonomes-openai-disponibles-france/",
-   "title": "ChatGPT : les Dots, agents IA autonomes d’OpenAI, sont enfin disponibles en France",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-02T16:19:28.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "OpenAI déploie progressivement ses Dots en France pour les abonnés Plus et Pro. Prospection, veille, supports de présentation... Ils peuvent prendre en charge des tâches qui demandent un suivi dans la durée.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/iphone-18e-nouveautes-abordable-smartphones-apple/",
-   "title": "iPhone 18e : voici les 2 nouveautés qui vous feront craquer pour le plus abordable des nouveaux smartphones Apple",
-   "source": "Presse-citron",
-   "date": "2026-12-02T16:00:06.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Apple devrait lancer l'iPhone 18e au printemps. Ce modèle sera plus abordable que les autres iPhone de la série, mais proposerait une façade moderne avec Dynamic Island, ainsi qu'un processeur gravé en 2 nm (comme celui ",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/breaking-news/openai-annonce-l-arrivee-de-dots-en-france-avec-carrefour-fnac-et-quatre-autres-partenaires/d048c6e8-ae4b-4aef-92f5-65116f587d4a?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "title": "OPENAI annonce l’arrivée de Dots en France avec CARREFOUR, FNAC et quatre autres partenaires",
-   "source": "FrenchWeb",
-   "date": "2026-12-02T14:51:43.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "OPENAI annonce l’arrivée de Dots en France avec CARREFOUR, FNAC et quatre autres partenaires",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/02/meta-commercialise-un-nouvel-accessoire-a-299-dollars-mais-a-quoi-sert-il-vraiment/",
-   "title": "Meta commercialise un nouvel accessoire à 299 dollars, mais à quoi sert-il vraiment ?",
-   "source": "Siècle Digital",
-   "date": "2026-12-02T14:40:56.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Meta vient d’ouvrir les commandes d’un tout nouvel accessoire au prix de 299 dollars. Baptisé Muse Charm, cet appareil permet de communiquer avec son agent IA, Muse. Meta commercialise un tout nouvel accessoire Dévoilé e",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/02/wikipedia-revele-ce-qui-a-le-plus-suscite-la-curiosite-des-francais-en-2026/",
-   "title": "Wikipédia révèle ce qui a le plus suscité la curiosité des Français en 2026",
-   "source": "Siècle Digital",
-   "date": "2026-12-02T14:37:14.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Wikipédia est toujours consultée malgré les LLM et les AI Overviews de Google qui répondent à de nombreuses requêtes informationnelles. Selon les résultats publiés par la Fondation Wikimedia, Lionel Messi figure parmi le",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/02/pour-emmanuel-macron-les-geants-de-lia-doivent-repondre-des-derives-de-leurs-modeles/",
-   "title": "Pour Emmanuel Macron, les géants de l’IA doivent répondre des dérives de leurs modèles",
-   "source": "Siècle Digital",
-   "date": "2026-12-02T14:26:14.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Alors que les dérapages des IA se multiplient, Emmanuel Macron a pris la parole sur ce sujet. Le président souhaite que les géants de l’IA soient tenus pour responsables lorsque leurs modèles causent des dommages. Des dé",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/ai-overviews-criteres-utilises-google-choisir-sources/",
-   "title": "AI Overviews : les critères utilisés par Google pour choisir les sources",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-02T14:14:25.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Google publie une documentation inédite sur son classement et sur le choix des sources dans ses réponses IA. Dans le même temps, le premier lien de ces réponses recule depuis octobre, selon Peec AI.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/02/awin-prend-le-controle-dupfluence-pour-rapprocher-marketing-dinfluence-et-affiliation/",
-   "title": "Awin prend le contrôle d’Upfluence pour rapprocher marketing d’influence et affiliation",
-   "source": "Siècle Digital",
-   "date": "2026-12-02T14:14:11.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Awin, la plateforme de marketing de partenariats, vient d’annoncer l’acquisition d’une participation majoritaire dans Upfluence, une plateforme implantée à New York et à Lyon. Un moyen supplémentaire pour Awin de rapproc",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/origine-contenu-nouveau-levier-confiance-performance",
-   "title": "L’origine du contenu, ce nouveau levier de confiance et de performance",
-   "source": "Webmarketing & co'm",
-   "date": "2026-12-02T13:00:00.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "À l’heure où l’intelligence artificielle produit articles et analyses à une vitesse inédite, une question devient essentielle : d’où vient l’information ? Sa provenance émerge comme un facteur déterminant de confiance, d",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.leptidigital.fr/e-commerce/visa-agentic-ready-paiement-agents-ia-stripe-paypal-adyen-108663/",
-   "title": "Visa Agentic Ready : Visa prépare les e-commerçants aux paiements par IA",
-   "source": "Leptidigital",
-   "date": "2026-12-02T13:00:00.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Et si les assistants IA devenaient un nouveau canal de vente pour les e-commerçants ? Visa étend son programme Agentic Ready aux marchands et aux prestataires de paiement pour faciliter les transactions initiées par des ",
    "takeaway": ""
   }
  ]
