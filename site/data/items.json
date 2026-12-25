@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:38:00.928Z",
+ "updatedAt": "2026-12-25T13:29:04.293Z",
  "topics": [
   "UX",
   "CRO",
@@ -8,6 +8,83 @@
   "IA"
  ],
  "items": [
+  {
+   "url": "https://www.presse-citron.net/retraites-securite-sociale-carte-invalidite-5-gros-changements-pour-vos-finances-le-1er-janvier/",
+   "title": "Retraites, Sécurité sociale, carte invalidité… 5 gros changements pour vos finances le 1er janvier",
+   "source": "Presse-citron",
+   "date": "2026-12-25T06:55:09.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "De grosses évolutions sont à prévoir pour la nouvelle année.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogduwebdesign.com/blog/tech/chatgpt-for-marketing.html",
+   "title": "ChatGPT for Marketing : notre test du plugin avec Canva et Figma, et ce qui change pour les designers",
+   "source": "Blog du Webdesign",
+   "date": "2026-12-25T06:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "UX",
+    "CRO",
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Un brief, la charte du client et trois outils de design pilotés depuis la même conversation.C’est la promesse de ChatGPT for Marketing, lancé par OpenAI le 18 décembre 2026. Son plugin « Marketing » apprend le contexte d",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/sorciers-astrologues-et-voyants-completement-chamboulee-par-lia-la-silicon-valley-sen-remet-au-surnaturel/",
+   "title": "Sorciers, astrologues et voyants : complètement chamboulée par l’IA, la Silicon Valley s’en remet au surnaturel",
+   "source": "Presse-citron",
+   "date": "2026-12-24T18:00:56.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "De la voyance aux thèmes astraux, l’ésotérisme gagne du terrain dans la tech alors que l’IA bouleverse le secteur.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/la-banque-de-france-explique-pourquoi-les-femmes-representent-pres-de-55-des-personnes-dans-les-dossiers-de-surendettement/",
+   "title": "La Banque de France explique pourquoi les femmes représentent 55 % des dossiers de surendettement",
+   "source": "Presse-citron",
+   "date": "2026-12-24T17:00:20.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Un constat qui reflète surtout des réalités sociales bien concrètes : monoparentalité, chômage et écart salarial…",
+   "takeaway": ""
+  },
+  {
+   "url": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
+   "title": "L’IA s’invite dans l’ERP : comment Business Central réconcilie enfin logistique et finance ?",
+   "source": "Siècle Digital",
+   "date": "2026-12-24T15:23:08.000Z",
+   "score": 6,
+   "topics": [
+    "CRO",
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier. Pourtant, les tâches administratives restent souvent labo",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/android-veut-mettre-fin-a-la-galere-des-casques-bluetooth-dans-lavion-voici-comment/",
+   "title": "Android veut mettre fin à la galère des casques Bluetooth dans l’avion, voici comment",
+   "source": "Presse-citron",
+   "date": "2026-12-24T15:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Google propose une fonctionnalité qui facilite l'appairage des casques Bluetooth aux écrans d'avion.",
+   "takeaway": ""
+  },
   {
    "url": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
    "title": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
@@ -3632,78 +3709,6 @@
     "IA"
    ],
    "summary": "Un outil d’IA testé en mars, une banque d’images prise pour un client, une extension SEO jamais résiliée… Chez les freelances, consultants et dirigeants de TPE du marketing, les abonnements SaaS s’empilent sur la carte p",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/que-signifie-lexpression-humeur-rococo-quon-voit-partout-sur-les-reseaux-sociaux/",
-   "title": "Que signifie l’expression “d’humeur rococo” qu’on voit partout sur les réseaux sociaux ?",
-   "source": "Presse-citron",
-   "date": "2026-12-09T06:02:30.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Depuis quelques semaines, la jeune génération se dit d’humeur rococo. Mais qu’est-ce que cela peut bien vouloir dire ? On fait le point ensemble.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/canva-lance-cora/",
-   "title": "Canva lance Cora, une IA « plus rapide, plus abordable et plus intelligente »",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-08T18:00:48.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Déployée progressivement, Cora peut gérer une production de A à Z, en passant d'un format à un autre, mais aussi suggérer des pistes créatives. Elle succède à la version 2.0 de l'IA de Canva, jugée trop coûteuse pour êtr",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/dreo-720s-test/",
-   "title": "J’ai affronté la vague de froid avec le mini-radiateur Dreo 720S, peut-il sauver votre hiver ?",
-   "source": "Presse-citron",
-   "date": "2026-12-08T17:34:11.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Le Dreo 720S est un chauffage d’appoint électrique et connecté qui a la particularité de diffuser l’air chaud à 360 degrés. Je l’ai utilisé pour affronter le froid.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/cetait-un-defi-amusant-ce-joueur-de-gta-6-a-fini-le-jeu-sans-tuer-personne-ou-presque/",
-   "title": "“C’était un défi amusant” : ce joueur de GTA 6 a fini le jeu sans tuer personne (ou presque)",
-   "source": "Presse-citron",
-   "date": "2026-12-08T16:58:20.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "En deux semaines, il a terminé le jeu le plus attendu de l’année de manière pacifique.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/08/reddit-durcit-les-regles-pour-les-mineurs-et-generalise-son-systeme-de-detection-de-lage/",
-   "title": "Reddit durcit les règles pour les mineurs et généralise son système de détection de l’âge",
-   "source": "Siècle Digital",
-   "date": "2026-12-08T16:26:35.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Plusieurs pays, comme l’Australie, ont décidé de restreindre l’accès aux réseaux sociaux pour les plus jeunes en raison des dérives que nous connaissons tous (harcèlement, contenus sensibles…). Il n’est donc pas surprena",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/08/suno-veut-preserver-la-remuneration-des-artistes-qui-sappuient-sur-lintelligence-artificielle-pour-creer/",
-   "title": "Suno veut préserver la rémunération des artistes qui s’appuient sur l’intelligence artificielle pour créer",
-   "source": "Siècle Digital",
-   "date": "2026-12-08T16:23:38.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Les musiques générées par IA envahissent les réseaux, notamment la plateforme YouTube, qui vient de décider de les démonétiser dans certains cas. Aujourd’hui, il existe des applications assez bluffantes qui vous permette",
    "takeaway": ""
   }
  ]
