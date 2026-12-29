@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:08:00.916Z",
+ "updatedAt": "2026-12-29T14:51:20.244Z",
  "topics": [
   "UX",
   "CRO",
@@ -8,6 +8,168 @@
   "IA"
  ],
  "items": [
+  {
+   "url": "https://www.presse-citron.net/vous-utilisez-gmail-avec-une-adresse-orange-free-ou-sfr-cest-bientot-fini/",
+   "title": "Vous utilisez Gmail avec une adresse Orange, Free ou SFR ? C’est bientôt fini…",
+   "source": "Presse-citron",
+   "date": "2026-12-29T13:02:10.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Google s’apprête à supprimer une fonctionnalité particulièrement pratique pour ceux qui jonglent avec plusieurs adresses e-mail. Heureusement, il existe une astuce pour continuer à recevoir tous ses messages au même endr",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/geo-comment-rendre-contenus-citables-chatgpt-perplexity-ai-overviews",
+   "title": "GEO : comment rendre vos contenus citables par ChatGPT, Perplexity et les AI Overviews",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-29T13:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Quand un client pose une question sur votre métier à un assistant IA, la réponse cite quelques sources. La question qui intéresse une entreprise est simple : est-ce que mon site en fait partie ? Les moteurs de réponse ne",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/webmarketing/seo/chatgpt-search-criteres-classement-openai-autorite-123275/",
+   "title": "GEO sur ChatGPT : ces 3 critères comptent plus que tout le reste (selon OpenAI)",
+   "source": "Leptidigital",
+   "date": "2026-12-29T12:07:48.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Vos liens et votre notoriété vous aident-ils à apparaître dans ChatGPT ? En décembre 2026, OpenAI a détaillé comment son moteur classe les pages web : trois critères, et pas un mot sur l’autorité. Voici ce qu’il faut ret",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/claude-desktop-umber-finch-inspection-ordinateurs-anthropic-123266/",
+   "title": "Claude Desktop inspectait des ordinateurs sans le consentement de ses utilisateurs : Anthropic s’excuse",
+   "source": "Leptidigital",
+   "date": "2026-12-29T11:24:35.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Avez-vous ouvert Claude Desktop avec un compte personnel entre le 15 et le 27 décembre 2026 ? Votre ordinateur, même professionnel, a pu être inspecté sans que vous le sachiez. Anthropic a retiré le module et présenté se",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/webmarketing/seo/search-console-api-clics-ia-ai-overviews-ai-mode-123256/",
+   "title": "Search Console : isoler les clics IA de Google via l’API, c’est désormais possible",
+   "source": "Leptidigital",
+   "date": "2026-12-29T10:40:34.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Savez-vous quelle part de votre trafic Google vient de ses réponses IA ? Vos rapports qui se servaient de l’API la comptaient déjà, sans pour autant vous donner sa répartition exacte. Depuis le 9 décembre 2026, l’API Sea",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.abondance.com/20261229-3219646-google-shopping-llm-regroupement-requetes.html",
+   "title": "Google Shopping : des LLM remplacent les embeddings pour regrouper les requêtes par besoin",
+   "source": "Abondance",
+   "date": "2026-12-29T10:19:13.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "Parcours utilisateur",
+    "IA"
+   ],
+   "summary": "Google confie le tri des requêtes Shopping aux LLM La méthode est décrite dans un billet du blog Google Research, signé par Alexander Knop (Staff Research Scientist chez Google Research) et Aymane Lotfi (ingénieur logici",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/redacteur-publicitaire-gagnez-temps-ecrivez-mieux-8-raccourcis-ia",
+   "title": "Oyez, oyez, rédacteur publicitaire ! Gagnez du temps et écrivez mieux avec ces 8 raccourcis IA",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-29T10:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Faut-il utiliser l’intelligence artificielle quand on est rédacteur publicitaire ? Oui, mais certainement pas pour lui confier systématiquement la rédaction de vos textes. Pages de vente impersonnelles, e-mails remplis d",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.presse-citron.net/a-quelle-heure-wero-et-les-virements-seront-ils-bloques-cette-semaine-chez-les-banques/",
+   "title": "À quelle heure Wero et les virements seront-ils bloqués cette semaine chez les banques ?",
+   "source": "Presse-citron",
+   "date": "2026-12-29T09:30:37.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "En cette fin d’année 2026, les virements SEPA classiques seront bloqués. Mais certaines banques en profitent aussi pour bloquer Wero et les virements instantanés. L’heure peut différer selon l’établissement.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/ia-pme-savoir-rediger-prompt-ne-suffit-plus",
+   "title": "IA en PME : savoir rédiger un prompt ne suffit plus. Et après ?",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-29T08:30:00.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Comment passer d’un usage ponctuel de l’IA à des méthodes de travail que vos équipes pourront réutiliser ? En formation, je demande aux participants d’arriver avec des tâches qu’ils doivent réellement faire dans leur ent",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/gestion-entreprise/crm-organisme-formation-111051/",
+   "title": "CRM pour organisme de formation : logiciels et tarifs 2026",
+   "source": "Leptidigital",
+   "date": "2026-12-29T06:30:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Un organisme de formation ne vend pas seulement à des prospects : une affaire gagnée devient une session, avec une convention, des inscrits, un émargement, parfois un financeur, et des preuves à conserver pour Qualiopi. ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webrankinfo.com/dossiers/strategies-de-liens/tutoriel-redirections",
+   "title": "Le guide de la redirection 301 pour le SEO",
+   "source": "WebRankInfo",
+   "date": "2026-12-28T21:26:12.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Vous avez changé une URL, supprimé une page ou trouvé des redirections dans un audit ? Le bon code dépend de votre situation, et ce n'est pas toujours une 301. Trouvez votre cas dans mon tableau, copiez le code pour votr",
+   "takeaway": ""
+  },
+  {
+   "url": "https://blog-ux.com/quelle-est-la-meilleure-agence-geo-pour-une-marque-francaise/",
+   "title": "Quelle est la meilleure agence GEO pour une marque française ?",
+   "source": "Blog UX",
+   "date": "2026-12-28T17:43:27.000Z",
+   "score": 6,
+   "topics": [
+    "UX",
+    "Webmarketing"
+   ],
+   "summary": "Le GEO ne repart pas de très loin. Les bases restent celles du SEO : accessibilité, contenu, entités claires, autorité. Après, autre sujet. Est-ce que la marque ressort dans les réponses génératives ? La façon dont elle ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/meta-muse-video-2-cas-usage-marketing-communication-110735/",
+   "title": "Muse Video 2 : 11 cas d’usage concrets en marketing et communication",
+   "source": "Leptidigital",
+   "date": "2026-12-28T16:39:17.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Meta a récemment dévoilé Muse Video 2 et Muse Image 2, ses nouveaux modèles de création vidéo et d’image. Voici de quoi ils sont capable et quelques cas d’usage concrets à adapter pour vous donner un aperçu de tout ce qu",
+   "takeaway": ""
+  },
   {
    "url": "https://www.webmarketing-com.com/strategie-trouver-clients-linkedin-sans-prospection-froid",
    "title": "Ma nouvelle stratégie pour trouver des clients sur LinkedIn sans prospection à froid",
@@ -3541,167 +3703,6 @@
     "IA"
    ],
    "summary": "FACTORIAL signe un accord pour racheter KENJO et acquiert AGYN pour lancer son laboratoire d’IA",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.webmarketing-com.com/fiches-produit-ia-300-reponses-chatgpt-gemini-perplexity-sur-100-parfums-nous-apprennent",
-   "title": "Fiches produit et IA : ce que 300 réponses de ChatGPT, Gemini et Perplexity sur 100 parfums nous apprennent",
-   "source": "Webmarketing & co'm",
-   "date": "2026-12-10T08:30:00.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Sur 100 parfums, Gemini a ajouté au moins une note absente de la liste officielle dans 49 % de ses réponses, contre 24 % pour ChatGPT et 25 % pour Perplexity. Les ajouts étaient plus fréquents quand la liste officielle é",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/nvidia-reduit-salaire-pdg-jensen-huang-1-dollar-apres-scandale-ebranle-geant/",
-   "title": "NVIDIA réduit le salaire de son PDG Jensen Huang à 1 dollar après un scandale qui a ébranlé le géant",
-   "source": "Presse-citron",
-   "date": "2026-12-10T07:34:59.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Après six semaines d'une crise qui aurait pu éclabousser l'industrie de l'IA tout entière, le conseil d'administration de NVIDIA sort le martinet pour punir son patron. Jensen Huang ne touchera plus qu'un dollar de salai",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/hypocrite-elon-musk-sen-prend-violemment-a-lewis-hamilton-qui-lui-repond-sans-trembler/",
-   "title": "« Hypocrite » : Elon Musk s’en prend violemment à Lewis Hamilton qui lui répond sans trembler",
-   "source": "Presse-citron",
-   "date": "2026-12-10T06:53:25.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Un affrontement se joue entre les deux hommes sur les réseaux sociaux.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
-   "source": "FrenchWeb",
-   "date": "2026-12-10T06:14:59.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "AI FIRST · Richard Menneveux · 10/12/2026 L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les expérimentations et les premiers déploiements à grande échelle, les entreprise",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/aws-et-azure-sous-dma-bruxelles-veut-rendre-le-cloud-plus-facile-a-quitter/900000109?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "title": "AWS et AZURE sous DMA, Bruxelles veut rendre le cloud plus facile à quitter",
-   "source": "FrenchWeb",
-   "date": "2026-12-10T06:02:11.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "COMPUTE POWER · La rédaction · 10/12/2026 Accès réservé — consultez les conditions sur FrenchWeb La Commission européenne a donné six mois à AMAZON et MICROSOFT pour mettre leurs services cloud en conformité avec le règl",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/ia-modeles-ouverts-battre-openai-anthropic/",
-   "title": "IA : les modèles ouverts vont-ils battre OpenAI et Anthropic ?",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-10T06:00:02.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "En un an, les modèles d'IA ouverts, que chacun peut télécharger, sont devenus majoritaires en volume chez les développeurs. Mais l'argent, la mise en production et l'origine de ces modèles racontent une histoire plus nua",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/ia-minis-google-compte-personnel/",
-   "title": "Il “agit comme un collègue”, mais c’est une IA : les “minis” de Google sont un avant-goût de ce qui pourrait arriver sur votre compte personnel",
-   "source": "Presse-citron",
-   "date": "2026-12-09T19:00:54.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Google vient d'annoncer une importante mise à jour de son IA pour les entreprises. Et, parmi les nouveautés, il y a les minis, une forme d'intelligence artificielle qui peut se comporter comme un nouveau collègue au sein",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/iphone-vpn-gratuit-5-go-par-mois/",
-   "title": "Un cadeau de Noël pour les utilisateurs d’iPhone : un VPN gratuit qui offre 5 Go par mois vient juste d’arriver",
-   "source": "Presse-citron",
-   "date": "2026-12-09T17:00:30.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Le VPN gratuit intégré à Mozilla Firefox est maintenant disponible sur iPhone. Celui-ci protège l'adresse IP et l'historique, en plus de permettre à l'internaute de changer virtuellement de pays. En revanche, le VPN ne s",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.abondance.com/20261209-3157559-donnees-ia-reseaux-sociaux-api-search-console.html",
-   "title": "Les données IA générative, YouTube, TikTok, Instagram et X arrivent dans l’API Search Console",
-   "source": "Abondance",
-   "date": "2026-12-09T16:49:48.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Ce qu'il faut retenir : Google a ajouté le 9 décembre 2026 un paramètre optionnel « scope » à l'API Search Analytics : avec la valeur « generativeAi », il renvoie les clics, impressions et CTR des AI Overviews, de l'AI M",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/09/chatgpt-donne-a-ses-agents-ia-leur-propre-adresse-e-mail-pour-accomplir-des-taches/",
-   "title": "ChatGPT donne à ses agents IA leur propre adresse e-mail pour accomplir des tâches",
-   "source": "Siècle Digital",
-   "date": "2026-12-09T16:19:00.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "OpenAI a voulu simplifier le quotidien des utilisateurs d’IA en déployant les dots. Ce sont des agents autonomes qui peuvent gérer vos e-mails, vos sites et de nombreuses tâches. Une nouvelle fonctionnalité vient d’être ",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/09/le-new-york-times-accuse-grok-dexploiter-des-millions-darticles-sans-autorisation/",
-   "title": "Le New York Times accuse Grok d’exploiter des millions d’articles sans autorisation",
-   "source": "Siècle Digital",
-   "date": "2026-12-09T16:12:33.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Le New York Times vient de déposer une plainte contre SpaceX Super Intelligence (SpaceXSI), l’entreprise d’Elon Musk qui développe Grok. Le journal l’accuse d’avoir entraîné son IA sur des millions d’articles sans autori",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/09/canva-tente-de-simposer-face-aux-geants-de-lia-avec-son-nouvel-assistant-gratuit/",
-   "title": "Canva tente de s’imposer face aux géants de l’IA avec son nouvel assistant gratuit",
-   "source": "Siècle Digital",
-   "date": "2026-12-09T16:07:57.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Alors que Google a déployé Nano Banana 3 avec des fonctionnalités dignes d’un logiciel de création graphique, Canva riposte avec Cora, une nouvelle intelligence artificielle gratuite et plus performante. Contraint de sus",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/apres-deux-semaines-malbouffe-daliments-ultra-transformes-cerveau-subit-modifications-inquietantes/",
-   "title": "Après seulement deux semaines de malbouffe ou d’aliments ultra-transformés, votre cerveau subit des modifications inquiétantes",
-   "source": "Presse-citron",
-   "date": "2026-12-09T16:02:51.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Neuroscientifiques et nutritionnistes connaissaient déjà les dégâts cérébraux à long terme provoqués par la nourriture industrielle, mais une équipe de chercheuses américaines vient de constater que le cerveau des plus j",
    "takeaway": ""
   }
  ]
