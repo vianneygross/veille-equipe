@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T13:58:35.647Z",
+ "updatedAt": "2026-12-31T14:14:26.747Z",
  "topics": [
   "UX",
   "CRO",
@@ -8,6 +8,131 @@
   "IA"
  ],
  "items": [
+  {
+   "url": "https://www.presse-citron.net/elon-musk-a-t-il-secretement-utilise-claude-pour-rendre-grok-plus-intelligent/",
+   "title": "Elon Musk a-t-il secrètement utilisé Claude pour rendre Grok plus intelligent ?",
+   "source": "Presse-citron",
+   "date": "2026-12-31T13:28:40.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Pendant plus d’un an, des ingénieurs de SpaceX auraient utilisé l’intelligence artificielle d’Anthropic pour améliorer les performances de Grok. Une pratique à laquelle le concurrent d’Elon Musk aurait fini par mettre un",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/seo-2027-7-evolutions-bouleverser-referencement-naturel",
+   "title": "Que deviendra le SEO en 2027 ? 7 évolutions qui vont bouleverser le référencement naturel",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-31T10:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Le référencement naturel n’est pas mort, mais ses règles changent vite. Réponses générées par l’IA, agents autonomes, nouvelles attentes des entreprises : ce qui faisait votre visibilité hier ne suffira plus demain. Les ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/qwen-image-3-5-alibaba-generer-retoucher-images-ia-123365/",
+   "title": "Qwen-Image-3.5 : Alibaba dévoile son IA pour retoucher vos visuels à un tarif imbattable",
+   "source": "Leptidigital",
+   "date": "2026-12-31T08:46:35.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "Avec Qwen-Image-3.5, Alibaba promet plus de 100 retouches ciblées sans que le reste ne soit affecté et un rapport qualité / prix imbattable, jusqu’à plus de 17 fois moins cher que les meilleurs modèles d’OpenAI sur ces m",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/ia-et-personal-branding-6-marques-personnelles-qui-survivront",
+   "title": "IA et personal branding : faites-vous partie des 6 marques personnelles qui survivront ?",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-31T08:30:00.000Z",
+   "score": 6,
+   "topics": [
+    "Parcours utilisateur",
+    "IA"
+   ],
+   "summary": "Vous publiez régulièrement, soignez vos accroches et surveillez vos vues. Mais demain, lorsque les contenus produits par l’IA inonderont encore davantage les fils d’actualité, pourquoi vous chercherait-on, vous ? Les mar",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/intelligence-artificielle-ia/creer-podcast-ia-111049/",
+   "title": "Créer un podcast avec l’IA : voix, montage et diffusion",
+   "source": "Leptidigital",
+   "date": "2026-12-31T06:30:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Un podcast peut aujourd’hui naître d’un script écrit avec un assistant, d’une voix de synthèse ou d’un clone de la vôtre, puis être nettoyé, monté et diffusé avec des outils d’IA. Voici le flux de travail complet, étape ",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/webmarketing/seo/prix-audit-seo-111082/",
+   "title": "Prix d’un audit SEO : tarifs publiés et contenu attendu",
+   "source": "Leptidigital",
+   "date": "2026-12-31T06:16:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Combien faut-il payer pour faire auditer le référencement de son site ? Voici les tarifs que quatre prestataires français et une plateforme de freelances publient sur leurs pages publiques, ce qu’ils incluent dans leur a",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogdumoderateur.com/quiz-actualite-decembre-2026/",
+   "title": "Avez-vous bien suivi l’actualité digitale du mois de décembre 2026 ?",
+   "source": "Blog du Modérateur",
+   "date": "2026-12-31T06:00:47.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing",
+    "IA"
+   ],
+   "summary": "Meta lance un agent IA en France, Google restreint l'accès à ses résultats de recherche, Instagram durcit ses règles sur l'IA… Avez-vous gardé un œil sur l'actualité digitale avant les fêtes ?",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogduwebdesign.com/blog/webdesign/impeccable-skill-design-agent-ia.html",
+   "title": "Impeccable : la skill qui donne un vocabulaire de design à votre agent IA",
+   "source": "Blog du Webdesign",
+   "date": "2026-12-31T06:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "UX",
+    "IA"
+   ],
+   "summary": "Votre agent de code sort une interface en trois minutes, et elle ressemble à toutes les autres : la typo Inter partout, un dégradé violet, du texte gris posé sur un fond coloré. Impeccable est une skill open source qui a",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/emailing/sarbacane-vs-brevo-111048/",
+   "title": "Sarbacane (Positive User) vs Brevo : quel outil d’emailing choisir ?",
+   "source": "Leptidigital",
+   "date": "2026-12-31T05:53:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Sarbacane, fondé dans la métropole lilloise, et Brevo (ex Sendinblue), qui se présente comme « la plateforme marketing 100% française », sont deux plateformes d’emailing dont les prix d’entrée diffèrent nettement. Sarbac",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.webmarketing-com.com/concurrents-trouve-bons-mots-cles-recuperez-avantage-seo",
+   "title": "Vos concurrents ont déjà trouvé les bons mots-clés : récupérez leur avantage SEO !",
+   "source": "Webmarketing & co'm",
+   "date": "2026-12-30T15:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Vos concurrents attirent du trafic grâce à des requêtes auxquelles vous n’avez peut-être même pas pensé. Leurs pages produits, leurs FAQ, leurs avis clients et leurs articles de blog contiennent pourtant de précieux indi",
+   "takeaway": ""
+  },
   {
    "url": "https://www.webmarketing-com.com/relations-presse-et-ia-pourquoi-chatgpt-ne-cite-pas-votre-marque",
    "title": "Relations presse et IA : pourquoi ChatGPT ne cite pas votre marque ?",
@@ -3585,128 +3710,6 @@
     "IA"
    ],
    "summary": "TOPICS INDEX · Topics Index · 11/12/2026 Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle. Direc",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.blogdumoderateur.com/bulle-pari-francais-reseau-social-sans-haine-sans-ia-sans-desinformation/",
-   "title": "Bulle, le pari français d’un réseau social sans haine, sans IA et sans désinformation",
-   "source": "Blog du Modérateur",
-   "date": "2026-12-11T06:00:46.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Lancé en janvier 2026, le réseau social français Bulle laisse chaque membre choisir son algorithme. Son fondateur, Clément Étoré, détaille le fonctionnement de la plateforme, sa modération et ses ambitions.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-   "title": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "source": "FrenchWeb",
-   "date": "2026-12-11T04:40:10.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "MISTRAL AI pourrait-il s’installer sur l’ancien site d’ŸNSECT ?",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/si-vous-avez-peur-detre-licencie-par-un-algorithme-cette-nouvelle-loi-europeenne-devrait-vous-rassurer/",
-   "title": "Si vous avez peur d’être licencié par un algorithme, cette nouvelle loi européenne devrait vous rassurer",
-   "source": "Presse-citron",
-   "date": "2026-12-10T18:52:00.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Le 15 décembre, l'UE présenterait un projet de loi qui protège les employés à l'ère de l'intelligence artificielle. Et, parmi les mesures, il y aurait une règle qui exige que les décisions de licenciement soient prises p",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/pourquoi-ces-surligneurs-stabilo-se-vendent-ils-a-prix-dor-sur-vinted/",
-   "title": "Pourquoi ces surligneurs Stabilo se vendent-ils à prix d’or sur Vinted ?",
-   "source": "Presse-citron",
-   "date": "2026-12-10T16:42:42.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Depuis quelques semaines, des annonces de surligneurs Stabilo à plusieurs dizaines d’euros circulent sur Vinted et inquiètent les internautes.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/elle-va-detruire-humanite-obama-raconte-comment-elon-musk-alerte-ia-2015/",
-   "title": "« Elle va détruire l’humanité » : Obama raconte comment Elon Musk l’avait alerté sur l’IA dès 2015",
-   "source": "Presse-citron",
-   "date": "2026-12-10T16:41:37.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Invité du podcast d'Ezra Klein, Barack Obama, alors qu'il était encore Président, a raconté sa rencontre avec Elon Musk. Un Elon Musk « d'avant le MAGA et le DOGE », qui l'a alerté sur les dangers de l'IA. Il affirme avo",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/10/google-revele-ce-qui-a-suscite-la-curiosite-des-francais-en-2026/",
-   "title": "Google révèle ce qui a suscité la curiosité des Français en 2026",
-   "source": "Siècle Digital",
-   "date": "2026-12-10T15:57:53.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Les termes les plus tendance sur Google ne sont sans doute pas ceux auxquels vous vous attendez, mais il n’y a pas forcément de grandes surprises puisque les recherches sont liées aux événements. Le classement a été domi",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/10/avec-les-minis-google-veut-faire-entrer-les-agents-ia-dans-le-quotidien-des-entreprises/",
-   "title": "Avec les Minis, Google veut faire entrer les agents IA dans le quotidien des entreprises",
-   "source": "Siècle Digital",
-   "date": "2026-12-10T15:48:22.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "Après le déploiement des Dots chez ChatGPT, avec notamment leur propre adresse e-mail, Google propose à son tour des agents IA que le groupe souhaite implanter dans les entreprises. Baptisés « Minis », ces derniers peuve",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/10/en-difficulte-financiere-ubisoft-obtient-un-nouvel-investissement-de-448-millions-deuros-de-tencent/",
-   "title": "En difficulté financière, Ubisoft obtient un nouvel investissement de 448 millions d’euros de Tencent",
-   "source": "Siècle Digital",
-   "date": "2026-12-10T15:45:44.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Après avoir accusé de lourdes pertes au cours du premier semestre de son exercice 2026-2027, le géant français du jeu vidéo Ubisoft vient de conclure un accord portant sur un nouvel investissement de 448 millions d’euros",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/10/pres-dun-francais-sur-deux-envisage-de-sappuyer-sur-lia-pour-choisir-son-prochain-president/",
-   "title": "Près d’un Français sur deux envisage de s’appuyer sur l’IA pour choisir son prochain président",
-   "source": "Siècle Digital",
-   "date": "2026-12-10T15:43:25.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "L’élection présidentielle approche à grands pas, mais les Français n’ont pas forcément une idée précise du candidat qu’ils pourraient soutenir. L’intelligence artificielle pourrait leur venir en aide. Une étude montre qu",
-   "takeaway": ""
-  },
-  {
-   "url": "https://siecledigital.fr/2026/12/10/leurope-est-bien-decidee-a-saffranchir-de-visa-et-mastercard-grace-a-leuro-numerique/",
-   "title": "L’Europe est bien décidée à s’affranchir de Visa et Mastercard grâce à l’euro numérique",
-   "source": "Siècle Digital",
-   "date": "2026-12-10T15:38:11.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "L’Europe est résolue à se libérer des systèmes de paiement électroniques gérés par les opérateurs américains en lançant l’euro numérique. Ce dernier pourrait voir le jour en 2029. Le projet de l’euro numérique se concrét",
    "takeaway": ""
   }
  ]
