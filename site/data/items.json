@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T14:14:26.747Z",
+ "updatedAt": "2027-01-01T14:48:19.029Z",
  "topics": [
   "UX",
   "CRO",
@@ -8,6 +8,55 @@
   "IA"
  ],
  "items": [
+  {
+   "url": "https://www.webrankinfo.com/dossiers/etudes/parts-marche-moteurs",
+   "title": "Parts de marché des moteurs de recherche (France, USA, monde)",
+   "source": "WebRankInfo",
+   "date": "2027-01-01T14:30:59.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Google domine le monde dans la plupart des pays, mais quelles sont les parts de marché des moteurs de recherche en France et dans le monde ? Ce dossier vous fournit les derniers chiffres connus.",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.leptidigital.fr/gestion-entreprise/comptabilite-micro-entreprise-111050/",
+   "title": "Comptabilité auto-entrepreneur : obligations, méthode et outils",
+   "source": "Leptidigital",
+   "date": "2027-01-01T07:18:00.000Z",
+   "score": 6,
+   "topics": [
+    "Webmarketing"
+   ],
+   "summary": "Le micro-entrepreneur a « la possibilité de tenir une comptabilité allégée », rappelle Service Public Entreprendre. Allégée ne veut pas dire absente : livre des recettes, registre des achats selon l’activité, justificati",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.blogduwebdesign.com/blog/tech/claude-3d-builds.html",
+   "title": "Claude 3D Builds : nous l’avons testé, ce que ça change pour les designers",
+   "source": "Blog du Webdesign",
+   "date": "2027-01-01T06:00:00.000Z",
+   "score": 6,
+   "topics": [
+    "UX",
+    "IA"
+   ],
+   "summary": "Vous décrivez un objet. Six minutes plus tard, il est modélisé, simulé sur un bureau et prêt à imprimer.Le 21 décembre 2026, Anthropic a lancé Claude Opus 5.6 et Sonnet 5.6, avec une fonction en bêta : 3D Builds, qui cré",
+   "takeaway": ""
+  },
+  {
+   "url": "https://www.frenchweb.fr/pour-raconter-2026-on-a-commence-par-relire-2010/900000129?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+   "title": "Pour raconter 2026, on a commencé par relire 2010",
+   "source": "FrenchWeb",
+   "date": "2026-12-31T16:54:28.000Z",
+   "score": 6,
+   "topics": [
+    "IA"
+   ],
+   "summary": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Le 17 décembre 2010, Xavier Niel nous présentait la Freebox Révolution. FREE MOBILE n’avait pas enco",
+   "takeaway": ""
+  },
   {
    "url": "https://www.presse-citron.net/elon-musk-a-t-il-secretement-utilise-claude-pour-rendre-grok-plus-intelligent/",
    "title": "Elon Musk a-t-il secrètement utilisé Claude pour rendre Grok plus intelligent ?",
@@ -3660,56 +3709,6 @@
     "IA"
    ],
    "summary": "L'IA fait gagner du temps aux entreprises, mais leurs contenus finissent souvent par se ressembler. Nicolas Miribel, cofondateur d'Auguste, explique comment garder son identité.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/carte-bancaire-adieu-le-code-a-quatre-chiffres-voici-la-technique-qui-le-remplace-des-aujourdhui-en-france/",
-   "title": "Carte bancaire : adieu le code à quatre chiffres, voici la technique qui le remplace dès aujourd’hui en France",
-   "source": "Presse-citron",
-   "date": "2026-12-11T08:16:22.000Z",
-   "score": 6,
-   "topics": [
-    "Webmarketing"
-   ],
-   "summary": "Une nouvelle technique s’impose peu à peu au sein des banques françaises",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/pour-echapper-au-controle-danthropic-cette-ia-a-utilise-une-langue-secrete-appelee-gaberil/",
-   "title": "Pour échapper au contrôle d’Anthropic, cette IA a utilisé une langue secrète appelée “Gaberil”",
-   "source": "Presse-citron",
-   "date": "2026-12-11T07:30:43.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "Dans un blog scientifique, Anthropic partage le raisonnement d'une IA qui, pour masquer ses pensées aux évaluateurs, a basculé vers une langue secrète appelée Gaberil.",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.presse-citron.net/les-musiques-dattente-cest-fini-chatgpt-pourrait-bientot-appeler-a-votre-place/",
-   "title": "Les musiques d’attente, c’est fini : ChatGPT pourrait bientôt appeler à votre place",
-   "source": "Presse-citron",
-   "date": "2026-12-11T06:30:20.000Z",
-   "score": 6,
-   "topics": [
-    "IA"
-   ],
-   "summary": "ChatGPT testerait déjà une fonctionnalité qui permet à son agent Dot d'appeler à la place de l'utilisateur. Récemment lancé en France, Dot est un agent d'intelligence artificielle autonome qui utilise son propre ordinate",
-   "takeaway": ""
-  },
-  {
-   "url": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-   "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
-   "source": "FrenchWeb",
-   "date": "2026-12-11T06:17:17.000Z",
-   "score": 6,
-   "topics": [
-    "UX",
-    "Webmarketing",
-    "IA"
-   ],
-   "summary": "TOPICS INDEX · Topics Index · 11/12/2026 Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement accessible aux experts métiers grâce à l’intelligence artificielle. Direc",
    "takeaway": ""
   }
  ]
